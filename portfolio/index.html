@@ -1,21 +1,88 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
+    <title>Vite App</title>
+  </head>
+  <body>
+    <header class="flex flex-row flex-nowrap items-center p-8 text-white w-[100%] h-20 bg-gray-600 justify-between ">
+      <h1 class="text-[2em] font-bold font-[DancingScript]">Saif ur Rehman</h1>
+      <nav>
+        <ul class="list-none flex items-center gap-5">
+          <li>
+            <a href="#" class="hover:text-blue-200 hover:underline">Services</a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-blue-200 hover:underline">Works</a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-blue-200 hover:underline">Notes</a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-blue-200 hover:underline">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <div>
+        <p>+92 000 000000</p>
+      </div>
+    </header>
 
-<head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link href="/src/style.css" rel="stylesheet">
-  <title>Vite App</title>
-</head>
+    <section class="flex flex-row flex-wrap sm:flex-nowrap h-[40em] sm:h-[28em] items-center justify-between px-4 py-8 ">
+      <div class="w-[50%] h-full flex flex-col justify-end ">
+        <h1 class="text-[6em]/[1em] font-[Poiret] font-extrabold">Front-end Developer</h1>
+      </div>
 
-<body>
-  <div>
-    <h1 class="text-[3em] font-bold text-yellow-300 underline">
-      Hello world!
-    </h1>
-  </div>
-  <script type="module" src="/src/main.js"></script>
-</body>
+      <div class="w-[50%] h-full flex flex-col justify-between items-end">
+        <div class="w-70 h-70 bg-yellow-200"></div>
+        <p class="w-[80%] text-right font-[FiraSans-light]">
+          Hi I am <b class="text-[1.6em] font-[400]">Saif</b>, A Front-end Developer <br>
+          With a deep knoledge of <br>
+          Front-end Languages & Libraries
+        </p>
+      </div>
+    </section>
 
+    <section class="flex flex-row flex-wrap sm:flex-nowrap h-[40em] sm:h-[28em] items-center justify-between px-4 py-8 ">
+      
+      <div class="flex flex-col flex-wrap items-start justify-end gap-8 h-[100%] w-[50%]">
+        <h2 class="text-[3em]/[1em] font-[Poiret] font-extrabold">Who Am I?</h2>
+        <p>
+          A passionate front-end developer skilled in HTML, CSS, and JavaScript. I have experience building responsive websites with WordPress and am actively learning React.js to create more dynamic user interfaces. I'm eager to find an internship or freelance opportunity to apply my skills and continue learning.
+        </p>
+      </div>
+
+      <div class="flex flex-col flex-wrap items-end justify-center gap-6 h-[100%] w-[50%]">
+          <div class="flex flex-row flex-nowrap items-center justify-center gap-12 w-full h-[40%]">
+            <div class="flex flex-col items-center gap-4">
+              <h3 class="font-extraboldbold font-[FiraSans-Bold] text-[1.8em]">50+</h3>
+              <p class="font-[FiraSans-Regular] text-[0.9em]">Projects</p>
+            </div>
+            <div class="flex flex-col items-center gap-4">
+              <h3 class="font-extraboldbold font-[FiraSans-Bold] text-[1.8em]">32+</h3>
+              <p class="font-[FiraSans-Regular] text-[0.9em]">Clients</p>
+            </div>
+            <div class="flex flex-col items-center gap-4">
+              <h3 class="font-extraboldbold font-[FiraSans-Bold] text-[1.8em]">12+</h3>
+              <p class="font-[FiraSans-Regular] text-[0.9em]">Meetings</p>
+            </div>
+          </div>
+        
+          <div class="bg-gray-300 w-96 rounded-[1em]">
+            <div class="bg-green-600 w-[96%] text-center rounded-[1em] flex flex-nowrap items-center justify-center gap-2"><p class="text-[0.85em]">HTML, CSS</p><span class="text-[0.8em]">(60%)</span></div>
+          </div>
+          <div class="bg-gray-300 w-96 rounded-[1em]">
+            <div class="bg-yellow-500 w-[90%] text-center rounded-[1em] flex flex-nowrap items-center justify-center gap-2"><p class="text-[0.85em]">JavaScript</p><span class="text-[0.8em]">(90%)</span></div>
+          </div>
+          <div class="bg-gray-300 w-96 rounded-[1em]">
+            <div class="bg-blue-400 w-[40%] text-center rounded-[1em] flex flex-nowrap items-center justify-center gap-2"><p class="text-[0.85em]">React</p><span class="text-[0.8em]">(40%)</span></div>
+          </div>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
